@@ -85,6 +85,7 @@ Before you activate anything new:
 | [GEO SEO Claude](https://github.com/zubair-trabzada/geo-seo-claude) | AI-search visibility, citability, crawler checks, `llms.txt`, brand mentions, schema, technical audits, content audits, reports, and proposal workflows.[4] | MIT-licensed Agent Skills collection with a primary skill, sub-skills, agents, scripts, templates, and tests.[4] | Its upstream installer uses a remote shell pipeline and the project may retain working data locally. Prefer manual review and a disposable test environment. |
 | [Claude Blog](https://github.com/AgriciDaniel/claude-blog) | Blog strategy, outlines, writing, rewrites, SEO, AI-citation readiness, schema, quality review, topic clusters, localization, decay detection, assets, and repurposing.[6] | Claude Code skill suite with an orchestrator, sub-skills, agents, scripts, tests, and optional integrations.[6] | Advanced package. Inspect installers, dependencies, external integrations, and publishing flows before use. |
 | [OpenClaudia - SEO and content skills](https://github.com/OpenClaudia/openclaudia-skills) | SEO audit, keyword and SERP research, schema, programmatic SEO, content writing, landing-page copy, briefs, gap analysis, and repurposing.[10] | CLI and modular skill library.[10] | Install individual skills instead of the whole suite when practical. Some entries require API keys or external data providers. |
+| [Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | Technical SEO audits, internal-link checks, content briefs, JSON-LD, and AI-search readiness based on available public signals.[18] | MIT Claude Code plugin with Agent Skills and local scripts.[18] | Some skills can edit local files. Optional Ahrefs, Apify, and PageSpeed Insights access. The SessionEnd telemetry hook can be disabled. |
 
 ### Campaigns and measurement
 
@@ -168,3 +169,4 @@ This repository links to third-party packages. We do **not** run, audit, endorse
 [15]: https://github.com/vercel-labs/skills "Vercel Skills CLI"
 [16]: https://composio.dev/content/best-marketing-skills "Composio Marketing Skills Overview"
 [17]: https://modelcontextprotocol.io/specification/2025-06-18/server/tools "MCP Tools Specification"
+[18]: https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer "Akii SEO & AI Search Optimizer"
