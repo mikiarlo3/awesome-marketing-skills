@@ -102,6 +102,7 @@ Before you activate anything new:
 | [Marketing Skills for AI Agents - distribution skills](https://github.com/coreyhaines31/marketingskills/tree/main/skills) | Social, video, images, community, influencer, referrals, co-marketing, lead magnets, directory submissions, launches, and outbound-supporting workflows.[2] | Individual skills from the broad collection.[2] | Use authentic, consent-respecting distribution practices. Do not automate spam, fake engagement, or deceptive reviews. |
 | [AI Marketing Skills - content and media operations](https://github.com/ericosiu/ai-marketing-skills) | Podcast repurposing, video captions, video clips, long-form social content, and YouTube competitive analysis.[9] | Script-backed skill directories.[9] | Review external accounts, source rights, and data processing before execution. |
 | [OpenClaudia - social and outreach skills](https://github.com/OpenClaudia/openclaudia-skills) | Social content, LinkedIn, threads, community channels, email sequences, marketing automation, CRM, and outreach workflows.[10] | Modular skills plus live API integrations.[10] | **Potentially high impact.** Do not enable sending, posting, contact enrichment, or CRM changes without explicit human approval and compliance review. |
+| [Lead Scorer engagement review](https://github.com/nymphar-ai/lead-scorer-plugin/blob/main/plugins/lead-scorer-outreach/skills/linkedin-engagement-review/SKILL.md) | Review posts from saved LinkedIn, X, and Reddit watches, skip low-relevance posts, and draft three possible replies for each post worth answering.[18] | Agent Skill in the Lead Scorer plugin for Claude Code and Codex. Requires a Lead Scorer account and its hosted OAuth MCP server. | Reads watch results and saves review decisions and suggested comments in the workspace. The user chooses what to post. Adding an author or subreddit to a watch requires approval. |
 
 ### Advanced automation
 
@@ -168,3 +169,4 @@ This repository links to third-party packages. We do **not** run, audit, endorse
 [15]: https://github.com/vercel-labs/skills "Vercel Skills CLI"
 [16]: https://composio.dev/content/best-marketing-skills "Composio Marketing Skills Overview"
 [17]: https://modelcontextprotocol.io/specification/2025-06-18/server/tools "MCP Tools Specification"
+[18]: https://github.com/nymphar-ai/lead-scorer-plugin/blob/main/plugins/lead-scorer-outreach/skills/linkedin-engagement-review/SKILL.md "Lead Scorer engagement review"
