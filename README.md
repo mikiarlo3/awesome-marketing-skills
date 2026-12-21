@@ -111,6 +111,7 @@ These earn their place, but they are for technical marketers who already think i
 |---|---|---|
 | [AI Marketing Skills](https://github.com/ericosiu/ai-marketing-skills) | Complete workflows for experiment design, content operations, revenue intelligence, conversion, analytics, and pipeline support.[9] | It includes Python dependencies, environment variables, optional telemetry, and workflows that may touch prospect or revenue data.[9] |
 | [OpenClaudia](https://github.com/OpenClaudia/openclaudia-skills) | Large open marketing toolkit spanning search, content, ads, social, analytics, CRM, outreach, assets, and growth.[10] | It documents numerous external APIs and write-capable functions such as email, social publishing, webhooks, and CRM access.[10] |
+| [ReMynd](https://remyndai.com) | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. | - |
 
 ## Platforms, formats, and tools
 
