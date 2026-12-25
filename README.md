@@ -70,6 +70,7 @@ Before you activate anything new:
 | [Marketing Skills for AI Agents](https://github.com/coreyhaines31/marketingskills) | Product marketing context, CRO, copy, SEO and AI SEO, analytics, retention, RevOps, GTM, launch, research, pricing, and distribution workflows.[2] | MIT-licensed Agent Skills collection documented for Claude Code, Codex, Cursor, Windsurf, and compatible hosts.[2] | **Best broad starting point.** Review optional tools and do not let a workflow act on ads, CRM, or websites without approval. |
 | [Marketing Team Skills Collection](https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill) | Content production, demand generation, product marketing strategy, app-store optimization, social analysis, and campaign analytics.[7] | Multi-agent bundle with published install paths for Claude Code, Cursor, VS Code, Copilot, Goose, Amp, and Codex.[7] | Includes Python tooling. Test data sources and do not treat upstream performance benchmarks as independently verified. |
 | [Running Marketing Campaigns](https://github.com/SpillwaveSolutions/running-marketing-campaigns-agent-skill) | Campaign planning, UTM governance, content, email, social, brand voice, SEO/GEO, and measurement.[8] | Portable Agent Skill with documented installer and manual routes for Claude Code, Codex, OpenCode, Gemini, and other listed hosts.[8] | Small, focused project with local Python utilities. Inspect before running and validate tracking output against your analytics conventions. |
+| [Leadsets GTM skills](https://github.com/leadsets/leadsets-skills) | Building B2B prospect lists, enriching and verifying contacts, researching accounts, and cleaning CRM records.[18] | MIT-licensed Agent Skills collection (50 skills) documented for Claude, ChatGPT, Cursor, and agents that read SKILL.md.[18] | Needs a Leadsets API key; the free plan includes 1,000 free enrichments plus 100 free search records, lifetime, no card. Review any CRM write steps before running them. |
 
 ### Copy and messaging
 
@@ -168,3 +169,4 @@ This repository links to third-party packages. We do **not** run, audit, endorse
 [15]: https://github.com/vercel-labs/skills "Vercel Skills CLI"
 [16]: https://composio.dev/content/best-marketing-skills "Composio Marketing Skills Overview"
 [17]: https://modelcontextprotocol.io/specification/2025-06-18/server/tools "MCP Tools Specification"
+[18]: https://github.com/leadsets/leadsets-skills "Leadsets GTM skills"
